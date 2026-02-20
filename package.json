@@ -1,0 +1,21 @@
+{
+  "name": "site-gloria",
+  "version": "1.0.0",
+  "description": "Gloria - Fashion e-commerce website",
+  "main": "js/app.js",
+  "scripts": {
+    "start": "http-server",
+    "build": "echo 'Build process not yet configured'",
+    "dev": "echo 'Dev process not yet configured'"
+  },
+  "keywords": [
+    "fashion",
+    "ecommerce",
+    "clothing"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}
